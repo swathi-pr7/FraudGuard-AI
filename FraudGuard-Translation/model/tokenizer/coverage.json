@@ -1,0 +1,112 @@
+{
+ "character_coverage": 0.9999,
+ "mixed_script_pieces": 0,
+ "other_script_distinct": 932,
+ "other_script_occurrences": 4573,
+ "other_script_pieces": 0,
+ "required_chars": 650,
+ "required_chars_not_in_vocab": 0,
+ "required_min_count": 100,
+ "scripts": {
+  "Beng": {
+   "block_letters": 75,
+   "block_letters_in_vocab": 61,
+   "byte_fallback_char_rate": 2.11e-06,
+   "required_chars": 62,
+   "seen_distinct": 71,
+   "seen_distinct_not_in_vocab": 9,
+   "seen_occurrences": 33639548,
+   "vocab_pieces": 1873
+  },
+  "Deva": {
+   "block_letters": 185,
+   "block_letters_in_vocab": 68,
+   "byte_fallback_char_rate": 5.6e-06,
+   "required_chars": 69,
+   "seen_distinct": 84,
+   "seen_distinct_not_in_vocab": 15,
+   "seen_occurrences": 50574381,
+   "vocab_pieces": 2606
+  },
+  "Gujr": {
+   "block_letters": 79,
+   "block_letters_in_vocab": 61,
+   "byte_fallback_char_rate": 7.97e-06,
+   "required_chars": 61,
+   "seen_distinct": 72,
+   "seen_distinct_not_in_vocab": 11,
+   "seen_occurrences": 21719045,
+   "vocab_pieces": 1330
+  },
+  "Guru": {
+   "block_letters": 69,
+   "block_letters_in_vocab": 56,
+   "byte_fallback_char_rate": 5.78e-06,
+   "required_chars": 56,
+   "seen_distinct": 65,
+   "seen_distinct_not_in_vocab": 9,
+   "seen_occurrences": 20575060,
+   "vocab_pieces": 1230
+  },
+  "Knda": {
+   "block_letters": 80,
+   "block_letters_in_vocab": 62,
+   "byte_fallback_char_rate": 2.72e-06,
+   "required_chars": 62,
+   "seen_distinct": 70,
+   "seen_distinct_not_in_vocab": 8,
+   "seen_occurrences": 24289080,
+   "vocab_pieces": 1431
+  },
+  "Latn": {
+   "block_letters": 706,
+   "block_letters_in_vocab": 55,
+   "byte_fallback_char_rate": 6.926e-05,
+   "required_chars": 56,
+   "seen_distinct": 209,
+   "seen_distinct_not_in_vocab": 153,
+   "seen_occurrences": 33555430,
+   "vocab_pieces": 1736
+  },
+  "Mlym": {
+   "block_letters": 90,
+   "block_letters_in_vocab": 71,
+   "byte_fallback_char_rate": 6.41e-06,
+   "required_chars": 71,
+   "seen_distinct": 77,
+   "seen_distinct_not_in_vocab": 6,
+   "seen_occurrences": 25447271,
+   "vocab_pieces": 1465
+  },
+  "Orya": {
+   "block_letters": 74,
+   "block_letters_in_vocab": 61,
+   "byte_fallback_char_rate": 1.321e-05,
+   "required_chars": 61,
+   "seen_distinct": 69,
+   "seen_distinct_not_in_vocab": 8,
+   "seen_occurrences": 17035903,
+   "vocab_pieces": 1117
+  },
+  "Taml": {
+   "block_letters": 51,
+   "block_letters_in_vocab": 46,
+   "byte_fallback_char_rate": 2.55e-06,
+   "required_chars": 46,
+   "seen_distinct": 55,
+   "seen_distinct_not_in_vocab": 9,
+   "seen_occurrences": 25116811,
+   "vocab_pieces": 1338
+  },
+  "Telu": {
+   "block_letters": 81,
+   "block_letters_in_vocab": 62,
+   "byte_fallback_char_rate": 4.52e-06,
+   "required_chars": 62,
+   "seen_distinct": 69,
+   "seen_distinct_not_in_vocab": 7,
+   "seen_occurrences": 23672244,
+   "vocab_pieces": 1478
+  }
+ }
+}

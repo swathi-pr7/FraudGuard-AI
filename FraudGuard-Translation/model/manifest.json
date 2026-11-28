@@ -1,0 +1,47 @@
+{
+ "bytes": {
+  "decoder_side0.onnx": 6364405,
+  "decoder_side1.onnx": 6364405,
+  "embed_q.npy": 8192128,
+  "embed_scale.npy": 64128,
+  "encoder.onnx": 30717715,
+  "outproj.onnx": 8256575,
+  "slice_ids.npy": 128128
+ },
+ "config": {
+  "d_model": 512,
+  "dec_kv_heads": 2,
+  "dec_layers": 2,
+  "enc_layers": 10,
+  "ffn_dim": 1280,
+  "head_dim": 64,
+  "max_dec_pos": 2560,
+  "max_src_len": 2048,
+  "n_heads": 8,
+  "norm_eps": 1e-06,
+  "pad_id": 0,
+  "per_target_decoder_ffn": true,
+  "rope_theta": 10000.0,
+  "vocab_size": 16000
+ },
+ "embed_table": "int8",
+ "files": {
+  "decoder_side0.onnx": "4b20f8d03c0a2421594c590d3923f8faaf5e074fb5cf48015232c2b67d2d6163",
+  "decoder_side1.onnx": "80ca7411366494d0bdb8c425c56b75d9457a121b22b43aea34d85c660b351e78",
+  "embed_q.npy": "6a1eaadd0476db8d929151b9bbbc4c8f56db562fc34e719599fb99cf602f7b60",
+  "embed_scale.npy": "22dc793843d637e9fe859f35ca976d6b838a4f5e41bbd7c6a6155fbc89d0e2ee",
+  "encoder.onnx": "862fb8849742fe463fe5134a96ac406bf159926757a81984aeabff82cc750e23",
+  "outproj.onnx": "4815366009fc005e51c96bda1fcab670d10aeff69c2dbb40bc12301f9609e5a3",
+  "slice_ids.npy": "e406f259d7ba4c400ece8134beb71832f6e38b0d8773d357b6082f79f8e06f27"
+ },
+ "ir_version": 8,
+ "opset": 17,
+ "params": 48838656,
+ "schema": "indic-translate-mini-onnx-v1",
+ "scheme": "u8s8_rr",
+ "sides": [
+  0,
+  1
+ ],
+ "slice_n": 16000
+}

@@ -1,0 +1,11 @@
+FraudGuard AI V5 — URL and Email screening patch
+Prerequisite: the V5 accessibility patch (160 passing tests) on feature/v5-accessibility.
+Stop the Streamlit server. Ensure git status is clean. Extract the contents into D:\FraudGuard-AI, replacing frontend/easy_mode.py and frontend/translations.py. Other files are additions. No new dependencies or model changes.
+Run from the project root:
+  python -m pytest tests/test_link_email.py -q
+  python -m pytest tests/ -q
+  python -m streamlit run app.py --server.address localhost --server.port 8503
+Expected 26 new backend tests; expected full suite 186 if the prior 160 are unchanged.
+Simple mode: select Check a website link, or Check an email. Use Fill a demo example, then Check now. URL sample uses a documentation-only IP address (192.0.2.10). Do not open it. Email sample uses a fictional .example address. Check all three languages and both themes. Results are preliminary and appear on submission; re-submit to display in another language. Technical mode is unchanged.
+Limitations: Offline structural link heuristics, no DNS/network/reputation checks, no sender authentication, no attachment analysis, no inbox access. Email uses the existing English SMS/text model as a proxy, not a trained email classifier. No automatic input translation or new incident-summary integration; these preliminary screens clear prior incident selection to avoid accidental reporting of stale results. Do not provide real OTPs, passwords or sensitive information.
+Local verification: 26 backend tests passed using a stub classifier, Python syntax compiled. Full Streamlit/model integration and translation quality require verification on the user's laptop. Do not merge to main until checked.

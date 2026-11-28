@@ -1,0 +1,36 @@
+FraudGuard AI V5 - Optional message translation (phase 1)
+
+Prerequisite: commit e02d054 or the tested URL/email + Reply-to fix.
+Extract this ZIP directly into D:\FraudGuard-AI while the server is stopped.
+No new packages: requests is already included in project requirements.
+
+1. Activate the existing virtual environment and run python -m pytest tests/ -q.
+   Expected 202 total tests (190 previous + 12 new mocked translation tests).
+2. Run python -m streamlit run app.py --server.address localhost --server.port 8503.
+   English and manual verified translations must still work without an API key.
+3. To enable automatic translation, create a Google Cloud project, enable Cloud
+   Translation API (Basic v2), configure billing and quota, and create an API key
+   restricted to Cloud Translation API. Do not commit or share this key.
+   https://cloud.google.com/translate/docs/setup
+   https://cloud.google.com/translate/docs/authentication
+   https://cloud.google.com/products/translate/pricing
+4. In the same PowerShell terminal (server stopped), run:
+   $env:FRAUDGUARD_TRANSLATION_API_KEY = [System.Net.NetworkCredential]::new('', (Read-Host 'Translation API key' -AsSecureString)).Password
+   python -m streamlit run app.py --server.address localhost --server.port 8503
+5. In Simple mode > Check a message or call, open Translate a Kannada or Hindi message.
+   Choose language, paste fictional/redacted text, consent, Translate to English.
+   Review/edit the translation, confirm, Use reviewed translation, then Check now.
+   If translation fails, use a verified manual English translation instead.
+6. Stop server and remove the key from the current terminal:
+   Remove-Item Env:FRAUDGUARD_TRANSLATION_API_KEY
+
+Only message/call translation is added. Email and UPI retain the manual English
+input workflow; technical mode and original classifiers are unchanged. No live
+translation requests were tested during patch creation. The 12 unit tests use
+mocked API responses. Full Streamlit integration requires local verification.
+Translation is sent to Google only on explicit request and consent; no local
+persistent storage is added, but text exists in the current Streamlit session.
+Use fictional or redacted input only. Never submit real credentials. Do not
+expose the paid API to an unrestricted public deployment without access controls
+and quota/cost protections. Translation quality and fraud performance remain
+unvalidated; the interface is not a native multilingual classifier.

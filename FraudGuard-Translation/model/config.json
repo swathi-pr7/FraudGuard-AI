@@ -1,0 +1,128 @@
+{
+ "model_type": "indic-translate-mini",
+ "architecture": "encoder-decoder transformer",
+ "format": "onnx",
+ "library": "onnxruntime (not a transformers model)",
+ "num_parameters": 48838656,
+ "d_model": 512,
+ "encoder_layers": 10,
+ "decoder_layers": 2,
+ "attention_heads": 8,
+ "decoder_kv_heads": 2,
+ "head_dim": 64,
+ "ffn_dim": 1280,
+ "ffn_activation": "swiglu",
+ "position_encoding": "rotary",
+ "decoder_attention": "grouped-query",
+ "output_mask": "per target language",
+ "rope_theta": 10000.0,
+ "max_source_tokens": 2048,
+ "vocab_size": 16000,
+ "pad_token_id": 0,
+ "eos_token_id": 2,
+ "unk_token_id": 1,
+ "languages": [
+  "en",
+  "hi",
+  "ta",
+  "bn",
+  "te",
+  "ml",
+  "gu",
+  "pa",
+  "kn",
+  "mr",
+  "as",
+  "or"
+ ],
+ "language_tag_ids": {
+  "en": 3,
+  "hi": 4,
+  "ta": 5,
+  "bn": 6,
+  "te": 7,
+  "ml": 8,
+  "gu": 9,
+  "pa": 10,
+  "kn": 11,
+  "mr": 12,
+  "as": 13,
+  "or": 14
+ },
+ "directions": [
+  "en-hi",
+  "en-ta",
+  "en-bn",
+  "en-te",
+  "en-ml",
+  "en-gu",
+  "en-pa",
+  "en-kn",
+  "en-mr",
+  "en-as",
+  "en-or",
+  "hi-en",
+  "ta-en",
+  "bn-en",
+  "te-en",
+  "ml-en",
+  "gu-en",
+  "pa-en",
+  "kn-en",
+  "mr-en",
+  "as-en",
+  "or-en"
+ ],
+ "default_decoding": {
+  "beam": 5,
+  "length_penalty": 1.0
+ },
+ "tokenizer": {
+  "dir": "tokenizer",
+  "type": "sentencepiece unigram",
+  "files": [
+   "tokenizer.json",
+   "spm.model",
+   "spm.vocab",
+   "masks.json",
+   "fertility.json",
+   "coverage.json"
+  ]
+ },
+ "bundles": {
+  "int8": {
+   "dir": ".",
+   "precision": "int8",
+   "files": [
+    "manifest.json",
+    "decoder_side0.onnx",
+    "decoder_side1.onnx",
+    "embed_q.npy",
+    "embed_scale.npy",
+    "encoder.onnx",
+    "outproj.onnx",
+    "slice_ids.npy"
+   ],
+   "model_bytes": 60087484
+  },
+  "fp32": {
+   "dir": "fp32",
+   "precision": "fp32",
+   "files": [
+    "manifest.json",
+    "decoder_side0.onnx",
+    "decoder_side1.onnx",
+    "embed.npy",
+    "encoder.onnx",
+    "outproj.onnx",
+    "slice_ids.npy"
+   ],
+   "model_bytes": 237753988
+  }
+ },
+ "runtime": [
+  "numpy",
+  "onnxruntime",
+  "sentencepiece"
+ ]
+}

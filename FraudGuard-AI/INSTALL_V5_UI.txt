@@ -1,0 +1,36 @@
+FRAUDGUARD AI — V5 ACCESSIBILITY PATCH
+=====================================
+Based on the available Unified V4 final frontend patch. This is an overlay,
+not a complete project. Preserve the original project and models.
+
+Changes: simple public interface (default), original technical interface,
+English/Kannada/Hindi interface and basic safety advice, light/dark theme
+configuration, and 5 additional tests. No new dependencies or model changes.
+
+Installation on Windows (PowerShell, project at D:\FraudGuard-AI):
+1. Stop Streamlit (Ctrl+C). Run git status. Save any existing work first.
+2. Create a new branch from the clean stable version:
+   git switch -c feature/v5-accessibility
+3. Extract the ZIP into D:\FraudGuard-AI, preserving subfolders and replacing
+   only the matching files. Back up any locally changed config first.
+4. Activate the virtual environment and run:
+   python -m pytest tests/ -q
+   python -m streamlit run app.py
+5. Check simple Home, message demo, UPI demo, report download, all languages,
+   and the Technical (English) view. Choose Light/Dark/System from Streamlit's
+   top-right menu. Verify text contrast in both modes on desktop and mobile.
+6. Do not merge or publish until tests and the manual checks pass.
+
+Scope and limitations:
+* UI translations are offline dictionaries, not automatic translation of
+  user submissions. Enter verified English text/translation; the guard
+  blocks non-Latin letters but is not a language detector. Romanized or
+  code-mixed text is not validated. Translation errors can affect decisions.
+* Native Streamlit chrome, technical view and TXT report remain English.
+* Draft Kannada/Hindi strings require review by fluent speakers.
+* No bank or government API integration. Risk scores are not probabilities.
+* No live model test in the authoring environment: Streamlit and model files
+  are unavailable here. Python compilation and static catalog/config checks
+  are not a substitute for the real project tests. Run on your laptop.
+* If your local files differ from the prior frontend patch, compare before
+  replacing. The old frontend regression fixture now selects Technical view.

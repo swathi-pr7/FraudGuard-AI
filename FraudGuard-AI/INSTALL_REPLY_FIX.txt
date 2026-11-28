@@ -1,0 +1,1 @@
+Extract into D:\FraudGuard-AI and replace the three matching files. Run python -m pytest tests/ -q (expected 190). Restart Streamlit. Leave the optional Reply-to checkbox unchecked for ordinary email tests. Enable it only for a separate Reply-to header; invalid supplied addresses are still flagged. This UI change does not authenticate senders or change the classifier.

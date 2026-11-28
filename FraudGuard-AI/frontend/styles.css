@@ -1,0 +1,7 @@
+/* Theme-aware legacy technical view. Simple view uses native widgets. */
+.block-container { padding-top: 2rem; padding-bottom: 2rem; max-width: 1200px; }
+.main-title { font-size: 2.4rem; font-weight: 800; color: inherit; }
+.subtitle { font-size: 1.1rem; color: inherit; opacity: .85; margin-bottom: 1.2rem; }
+.feature-card { border: 1px solid currentColor; border-radius: 12px; padding: 18px; min-height: 140px; margin-bottom: 14px; }
+.feature-card h3, .feature-card p { color: inherit; }
+.footer { text-align: center; color: inherit; opacity: .75; font-size: .85rem; padding: 20px; }

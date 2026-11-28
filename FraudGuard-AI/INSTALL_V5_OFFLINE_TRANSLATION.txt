@@ -1,0 +1,34 @@
+FraudGuard AI V5 — Offline translation upgrade
+
+Prerequisite: 202-test message translation patch and the separately downloaded
+Indic Translate Mini model (sulabhkatiyar/indic-translate-mini, revision 22fe3ec).
+The app still uses the existing English detector. No changes to ML artifacts.
+
+1. Stop Streamlit. Extract these six files directly into D:\FraudGuard-AI.
+2. In the original app venv, execute:
+   python -m pytest tests/ -q
+   Expected: 215 tests (202 + 13 local translation tests).
+3. In the same terminal, set the model environment path:
+   $env:FRAUDGUARD_TRANSLATION_HOME = 'D:\FraudGuard-Translation'
+   python -m streamlit run app.py --server.address localhost --server.port 8503
+4. In Simple mode > Check a message or call, open Translate a Kannada or Hindi
+   message. Choose the source, paste a short fictional message, acknowledge the
+   privacy notice, then Translate to English. Review/edit the translation,
+   confirm it, select Use reviewed translation, then Check now.
+5. Test both threat and protective sentences; verify English and manual input
+   still work. Disconnect internet for a local smoke test if desired.
+
+The model is loaded in a fresh subprocess per request, with a 90-second timeout.
+Text is passed through stdin as JSON (ASCII escaping preserves Unicode); no
+shell invocation, model output or diagnostic logs are exposed. This is process
+isolation, not an OS sandbox. The community model code is not independently
+security-audited. Use fictional or redacted messages; inspect third-party code
+before handling sensitive data. No cloud translation request is made by the new
+panel. Older Google helper and its mocked tests remain unused by the new panel.
+
+The local model must be installed on the machine hosting Streamlit. A local
+Windows installation does not make cloud deployment translation-ready. If the
+model is missing or translation fails, enter verified English manually. This
+patch does not add email/UPI translation. Regional-language fraud detection
+accuracy has not been independently established. Keep the model and venv outside
+Git. Do not commit credentials, and review licensing before redistribution.

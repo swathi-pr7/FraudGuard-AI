@@ -1,0 +1,20 @@
+FraudGuard AI V5 — Optional screenshot OCR
+Baseline: feature/v5-accessibility, commit 5cd23f3 (215 tests).
+Extract directly into D:\FraudGuard-AI, replacing frontend/easy_mode.py and
+frontend/translations.py. No changes to the existing detector or translation worker.
+Requires Pillow (already installed) and local Tesseract 5.x with eng, kan, hin.
+Uses the executable directly with PNG bytes via stdin, not pytesseract.
+Set in PowerShell:
+$env:FRAUDGUARD_TESSERACT = "C:\Program Files\Tesseract-OCR\tesseract.exe"
+$env:TESSDATA_PREFIX = "D:\FraudGuard-OCR\tessdata"
+$env:FRAUDGUARD_TRANSLATION_HOME = "D:\FraudGuard-Translation"
+python -m pytest tests/ -q
+Expected 227 tests (215 existing + 12 new).
+python -m streamlit run app.py --server.address localhost --server.port 8503
+In simple mode > Check a message or call > Read a message screenshot, select
+English, confirm privacy, upload D:\FraudGuard-OCR\test.png, extract, review,
+confirm and use reviewed English text. Choose SMS or WhatsApp and Check now.
+For Kannada/Hindi, manually copy corrected extracted text into the translation
+panel (up to 500 characters) or supply a verified English translation.
+OCR is not image authenticity analysis or QR detection. No automatic assessment.
+Test actual screenshots, OCR errors, and UI on Windows before committing.

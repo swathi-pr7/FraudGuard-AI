@@ -1,0 +1,230 @@
+{
+ "bundle_scheme": "u8s8_rr",
+ "extra_bundles": {
+  "fp32": "fp32"
+ },
+ "files": [
+  {
+   "path": "manifest.json",
+   "sha256": "b96dfccbf35fa0f58281bda9a9a54e947db689b4ed0fbf80eb13b1f4ecf0adf8",
+   "size": 1349
+  },
+  {
+   "path": "decoder_side0.onnx",
+   "sha256": "4b20f8d03c0a2421594c590d3923f8faaf5e074fb5cf48015232c2b67d2d6163",
+   "size": 6364405
+  },
+  {
+   "path": "decoder_side1.onnx",
+   "sha256": "80ca7411366494d0bdb8c425c56b75d9457a121b22b43aea34d85c660b351e78",
+   "size": 6364405
+  },
+  {
+   "path": "embed_q.npy",
+   "sha256": "6a1eaadd0476db8d929151b9bbbc4c8f56db562fc34e719599fb99cf602f7b60",
+   "size": 8192128
+  },
+  {
+   "path": "embed_scale.npy",
+   "sha256": "22dc793843d637e9fe859f35ca976d6b838a4f5e41bbd7c6a6155fbc89d0e2ee",
+   "size": 64128
+  },
+  {
+   "path": "encoder.onnx",
+   "sha256": "862fb8849742fe463fe5134a96ac406bf159926757a81984aeabff82cc750e23",
+   "size": 30717715
+  },
+  {
+   "path": "outproj.onnx",
+   "sha256": "4815366009fc005e51c96bda1fcab670d10aeff69c2dbb40bc12301f9609e5a3",
+   "size": 8256575
+  },
+  {
+   "path": "slice_ids.npy",
+   "sha256": "e406f259d7ba4c400ece8134beb71832f6e38b0d8773d357b6082f79f8e06f27",
+   "size": 128128
+  },
+  {
+   "path": "fp32/manifest.json",
+   "sha256": "c7318dcd0cc8e2061a80531f91ca1343541c644a0badd735359011b06274ed0d",
+   "size": 1230
+  },
+  {
+   "path": "fp32/decoder_side0.onnx",
+   "sha256": "be1171594859cab0dc3cbee444f7c5e4c8fce99c70ca4616d58e910bc87b75eb",
+   "size": 25189384
+  },
+  {
+   "path": "fp32/decoder_side1.onnx",
+   "sha256": "c5b6581fcb027df1635ed71f337ea971ef5bbadbe397738abb0f4cbbafe6f6d0",
+   "size": 25189384
+  },
+  {
+   "path": "fp32/embed.npy",
+   "sha256": "59adcee4f109a13d574fee956b0c78374f9bfdad92704a7ec663be82daa4351b",
+   "size": 32768128
+  },
+  {
+   "path": "fp32/encoder.onnx",
+   "sha256": "3be063de50d1857a65b117879cddffa10637cbedd6cbb78dcc34480a53b206a2",
+   "size": 121710768
+  },
+  {
+   "path": "fp32/outproj.onnx",
+   "sha256": "f07a1bbedadb97e3598b00102ea1726a23b4ef9af1c43dd87bbf8f39fe1d92b1",
+   "size": 32768196
+  },
+  {
+   "path": "fp32/slice_ids.npy",
+   "sha256": "e406f259d7ba4c400ece8134beb71832f6e38b0d8773d357b6082f79f8e06f27",
+   "size": 128128
+  },
+  {
+   "path": "tokenizer/tokenizer.json",
+   "sha256": "94e3c1f391aef0ef3eeb8595642d45dcdb360eeacd7fb5b00aa3f843a762e739",
+   "size": 1345
+  },
+  {
+   "path": "tokenizer/spm.model",
+   "sha256": "e8bcc50309fa51f2d8a703ca3683d90587d4ac3183ddf148e0e532aaf6a7c7ee",
+   "size": 365998
+  },
+  {
+   "path": "tokenizer/spm.vocab",
+   "sha256": "6bc307e80875358755749e1ff5500ba1f5b217181474a1356f539106ba3dc4db",
+   "size": 375038
+  },
+  {
+   "path": "tokenizer/masks.json",
+   "sha256": "44d65e83c23f01e037b458580cfaa084178664636be26c87ecdcf1ac5e816c66",
+   "size": 1076317
+  },
+  {
+   "path": "tokenizer/fertility.json",
+   "sha256": "45a66947c9ff56c1bf2a2933f7905bacb0ee5b41de7dd3a29cc740446927481e",
+   "size": 3552
+  },
+  {
+   "path": "tokenizer/coverage.json",
+   "sha256": "056d6a965b5e3f5246a7f601cc579195a5b1cefed8cac94bd797cd0b06397fe0",
+   "size": 2826
+  },
+  {
+   "path": "README.md",
+   "sha256": "aa21939980de1b13672a2f7d4bf2d184cc9810c50e8495456af5db7597497139",
+   "size": 16554
+  },
+  {
+   "path": "config.json",
+   "sha256": "744b07f46f5b18115a9ae028ae8dc498fd7cd348b517ab927911a09826a83c1e",
+   "size": 2033
+  },
+  {
+   "path": "LICENSE",
+   "sha256": "1fc64b040037b32d4783ac8899165672d2e765165590f0ea84293aad338bc037",
+   "size": 13020
+  },
+  {
+   "path": "code/itm/__init__.py",
+   "sha256": "be1eef6d6b1900cb4c41afb1bb95083c3d4a9cc1ff6c05f48b512b85ea6f3780",
+   "size": 28
+  },
+  {
+   "path": "code/itm/data/__init__.py",
+   "sha256": "be1eef6d6b1900cb4c41afb1bb95083c3d4a9cc1ff6c05f48b512b85ea6f3780",
+   "size": 28
+  },
+  {
+   "path": "code/itm/data/tokenizer.py",
+   "sha256": "4eced05ffcfff93eaf56626c650bba48bc38a6a7a7920e5b482a28b437abe76c",
+   "size": 6354
+  },
+  {
+   "path": "code/itm/eval/__init__.py",
+   "sha256": "b675f61b2330be9e95af17a019c0780e847d696aa32123d6591b4337f9a81b00",
+   "size": 331
+  },
+  {
+   "path": "code/itm/eval/translate.py",
+   "sha256": "e987802caae68903623da80a7dd47ab7e7292723c9c98e2a7685d9afbc14c184",
+   "size": 6507
+  },
+  {
+   "path": "code/itm/export/__init__.py",
+   "sha256": "4a46d58e763049ad5d8281224f088e111eaec3ebb25e948ca5bca7025d39c7c6",
+   "size": 921
+  },
+  {
+   "path": "code/itm/export/runner.py",
+   "sha256": "3e1f3563dd7c8085f14bdf3138a062b8f2cd7a568f9fc3b9ea182fe06645af0e",
+   "size": 15404
+  },
+  {
+   "path": "code/itm/infer/__init__.py",
+   "sha256": "1193fde0cf55b62c382f28d9e26ff05a5e3b54f6ea455bbcac2e2ee299c26130",
+   "size": 764
+  },
+  {
+   "path": "code/itm/infer/__main__.py",
+   "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+   "size": 48
+  },
+  {
+   "path": "code/itm/infer/bench.py",
+   "sha256": "9cbdea07a3ee0f0a4eaca0cf316b16a935590bf69614b696914341c31cd75802",
+   "size": 4543
+  },
+  {
+   "path": "code/itm/infer/cli.py",
+   "sha256": "f2a91372e8e6b9829596460107a4dc35cd073247ef2f6912c6307236ac699718",
+   "size": 3484
+  },
+  {
+   "path": "code/itm/infer/engine.py",
+   "sha256": "d4fcbd778ad2bf4ea8f075be7aec55f1ddcd558a5986437cf3fa7748d9bc21b4",
+   "size": 8405
+  },
+  {
+   "path": "code/itm/infer/text.py",
+   "sha256": "37532b02186c21726d40c3c4699a73a2b4756067a76292c5e549dfb152f3a798",
+   "size": 3838
+  },
+  {
+   "path": "code/itm_common/__init__.py",
+   "sha256": "193fb48ba91521aa37ad72c2427455a732d991acc687183bb0d01cdf1d46d567",
+   "size": 1424
+  },
+  {
+   "path": "code/itm_common/digits.py",
+   "sha256": "2b91d06a4e0fa0789f6c4d846dd0a1a8fc69155c5385b73569b736eb673e805f",
+   "size": 1790
+  },
+  {
+   "path": "code/itm_common/normalise.py",
+   "sha256": "d0f18fd4f528a1240e38f2595e00ec89f75900f91399fb543f0a59085e3e5eb4",
+   "size": 8261
+  },
+  {
+   "path": "code/itm_common/scripts.py",
+   "sha256": "4cd01b40e5ed3bc7d9c001e0a8051fee810edc564b2e8249fa19142ceaf1540e",
+   "size": 4590
+  },
+  {
+   "path": "code/requirements.txt",
+   "sha256": "911aa4ef34115292b2654fa71cb498163a0c5b13d141207f62fa4c5eecfa0213",
+   "size": 32
+  },
+  {
+   "path": "examples/run_cli.sh",
+   "sha256": "24268e66343a880eddf113c2871f19cfa023a84890a1bd90aee4daf980bec7ae",
+   "size": 751
+  },
+  {
+   "path": "examples/translate.py",
+   "sha256": "f04d1bcf5f7c247f173a1c95742f06f17e7ffb092ddbe8408c0a0465f976dce8",
+   "size": 1592
+  }
+ ],
+ "schema": "indic-translate-mini-release-v1",
+ "total_bytes": 299769829
+}
